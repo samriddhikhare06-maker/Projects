@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notification</title>
+</head>
+<body>
+    <button>Notify</button>
+    <script>
+        const btn = document.querySelector("button");
+        btn.addEventListener("click", () => {
+            Notification.requestPermission()
+            .then(() => {
+                let notification = new Notification("Test", {
+                    body: "Hey There Its a Notification",
+                    icon: "https://tse1.mm.bing.net/th/id/OIP.V1IuV7C-1_kNnIr2bPC7ngHaEK?pid=Api&P=0&h=180",
+                })
+            })
+        })
+    </script>
+</body>
+</html>
